@@ -1,0 +1,10 @@
+{
+  "name": "Synapse AI Learning Workspace",
+  "description": "A structured, subject-based AI tutor workspace featuring dynamic learning cards, voice-guided lessons, and personalized progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
